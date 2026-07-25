@@ -1,0 +1,8 @@
+name: Build Test
+on: [push]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail Build
+        run: exit 1
